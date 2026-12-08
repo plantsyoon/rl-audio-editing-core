@@ -10,7 +10,7 @@
 **오디오 편집 강화학습 에이전트: 비용 인지형 정지·편집 결정 학습과 순차성 검증**
 
 강화학습 (2026년 2학기) 기말 프로젝트 · 1인 프로젝트
-GitHub: https://github.com/plantsyoon/rl-audio-editing · 학습 모델: [Release v1.0 — model_bundle.tar.gz](https://github.com/plantsyoon/rl-audio-editing/releases/tag/v1.0)
+GitHub: https://github.com/plantsyoon/rl-audio-editing-core (전체 실험 기록 원본: https://github.com/plantsyoon/rl-audio-editing) · 학습 모델: [Release v1.0 — model_bundle.tar.gz](https://github.com/plantsyoon/rl-audio-editing-core/releases/tag/v1.0)
 
 > **평가 범위.** CascadeEnv 주요 비교(§7)는 **RL-dev 1,347 clip의 바깥 5-fold OOF(out-of-fold)** 결과다. 실제 순차 편집 환경 SeqEditEnv(§3.2)의 수치는 이와 별도인 **RL-dev 120 clip 파일럿** 결과다. 따로 떼어 둔 RL-test 300 clip은 모든 개발이 끝날 때까지 봉인했다. `rl/evaluate.py`는 `FREEZE.json`이 없으면 `split="test"` 요청을 거부한다. RL-test 300은 평가 계획 `aecrl/FREEZE.json`을 먼저 커밋한 뒤 2026-12-07에 한 번 평가했다(`aecrl/runs/final/FINAL_TEST.md`). REINFORCE − E15 J_μ +2.26 [+0.68, +3.98](Holm .009), − rule_cascade +1.86(Holm .008)은 재현됐고, 사전 정지 분류기(+0.74)·DP plug-in(+0.52) 대비 우위와 사전 등록 P1(동등성)·P2(PPO − E15 품질, Holm .11)는 확인되지 않았다. 재현 명령은 `aecrl/scripts/final_train.py`, `final_test.py`다(README §1.3 (4)).
 
@@ -376,7 +376,7 @@ docs/background/           ← 개발 중 정리 문서: COURSE_PROJECT_FINAL_RE
 
 ## 9. Trained Checkpoints (학습된 모델)
 
-**다운로드: [GitHub Release v1.0](https://github.com/plantsyoon/rl-audio-editing/releases/tag/v1.0)** (묶음 `model_bundle.tar.gz`, 55,949,870 B ≈ 56 MB, sha256 `8aee3a392dfda593c61a731704784d7884083444aa1cc195f2a8d389f324f1fc`)
+**다운로드: [GitHub Release v1.0](https://github.com/plantsyoon/rl-audio-editing-core/releases/tag/v1.0)** (묶음 `model_bundle.tar.gz`, 55,949,870 B ≈ 56 MB, sha256 `8aee3a392dfda593c61a731704784d7884083444aa1cc195f2a8d389f324f1fc`)
 
 checkpoint는 git에 넣지 않는다(파일 수가 많고, 단일 파일은 최대 0.69 MB). 주 결과에 쓴 **선택 checkpoint만** 묶음 하나로 배포한다. 묶음은 서버에서 만들었고(2026-11-28), 자세한 목록·검증 결과는 `presentation/MODEL_CHECKPOINTS.md`에 있다.
 

@@ -17,7 +17,7 @@
 | 실험 셋업 (실험 환경) | 완료 | 6, 17, 39(A13 구현 흐름), 41(A13 CPU·버전·seed 규칙) | `aecrl/rl/evaluate.py`, `README.md` §1, `docs/REPRODUCTION.md` §5, §7.1 |
 | 평가 지표 | 완료 | 2, 12 (IF·CR·EM, J, Jμ, μ*), 38(A12 통계 방법) | `aecrl/rl/evaluate.py`, `aecrl/rl/stats.py` |
 | 결과 시각화 (그래프·테이블) | 완료 | 17–23, 33(A7 전체 표), 34(A8), 35(A9), 36(A10), 43(A15) | `presentation/figures/`, `presentation/figure_data/*.json`, `presentation/scripts/generate_figures.py` |
-| 여러 알고리즘 비교 | 완료 | 13, 20, 21, 33(A7: DDQN·REINFORCE·PPO·CQL·BC·비RL 전체) | `aecrl/algos/*/results*.json`, `summary.json`, `aecrl/runs/baselines/oof_baselines.json`, `phase2/sequential/results/c1_main.md` |
+| 여러 알고리즘 비교 | 완료 | 13, 20, 21, 33(A7: DDQN·REINFORCE·PPO·CQL·BC·비RL 전체, 아래 상자에 LinUCB/LinTS 밴딧) | `aecrl/algos/*/results*.json`, `summary.json`, `aecrl/runs/baselines/oof_baselines.json`, `phase2/sequential/results/c1_main.md` |
 | hyperparameter별 결과 비교 | 완료 | 17, 32(A6 전체 격자), 34(A8 보상 변형), 35(A9 상태 표현) | `presentation/figure_data/hp_grid.json`, `aecrl/algos/reinforce/RESULT_TABLES.md`, `aecrl/algos/ddqn/tables.md`, `phase2/reward/results/A1_own.json`, `phase2/state/results/state_summary.json` |
 | seed 변경 실험·신뢰구간 | 완료 | 17(5 seeds), 18(±1 sd, 25 run), 19, 20, 33(seed t-CI + paired bootstrap 95%), 43(test, seed 5개 평균) | `aecrl/rl/stats.py` · `presentation/figure_data/server_copies/reinforce_results/main.json`, `aecrl/algos/ppo/results_summary.json`, `aecrl/runs/final/test_results.json` |
 | 토의: 결과에 대한 생각 | 완료 | 4, 22 (사전 정지 오판), 23 (순차성), 24 (세 가지 발견) | `docs/background/COURSE_PROJECT_FINAL_RESULTS.md` §4.2 |
@@ -29,7 +29,7 @@
 |---|---|---|
 | 팀원 1명의 GitHub에 코드 게시 | 완료 | `https://github.com/plantsyoon/rl-audio-editing-core` (public, 2026-12-08). 전체 실험 기록 원본은 `https://github.com/plantsyoon/rl-audio-editing`. |
 | README에 설치·실행 방법 | 완료 | `README.md` §1(설치·데이터·명령·예상 출력, 2026-12-07 새 가상환경에서 실행 확인), 알고리즘별 명령은 `docs/REPRODUCTION.md` §6. 학습용 표 `aecrl/data/table.npz`가 저장소에 있어 테스트·학습·재평가를 저장소만으로 실행할 수 있다. |
-| 학습 모델 다운로드 링크 (README) | 완료 | 원본 저장소 Release v1.0: `model_bundle.tar.gz`(OOF checkpoint 285개, 55,949,870 B), `final_test_models.tar.gz`(RL-test 최종 모델 20개, 1,752,491 B). sha256은 README §4. |
+| 학습 모델 다운로드 링크 (README) | 완료 | 이 저장소 Release v1.0(https://github.com/plantsyoon/rl-audio-editing-core/releases/tag/v1.0, 원본 저장소와 같은 파일): `model_bundle.tar.gz`(OOF checkpoint 285개, 55,949,870 B), `final_test_models.tar.gz`(RL-test 최종 모델 20개, 1,752,491 B). sha256은 README §4. |
 | 보고서 PPT를 GitHub에서 볼 수 있게 | 완료 | pptx·pdf가 `presentation/`에 있고 README 첫 표에 링크. |
 | Cyber Campus 제출 | 미완료 | 사용자가 직접 제출(기한 2026-12-09). |
 | 첫 슬라이드에 학번·이름·GitHub 링크 | 완료 | 슬라이드 1: 이름 윤경주, 학번 320260094, GitHub URL(`rl-audio-editing-core`), 제출일 2026-12-09. `README.md` 3행에도 같은 정보. |
