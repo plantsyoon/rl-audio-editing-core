@@ -3,6 +3,8 @@
 > **이 저장소(43장판) 안내.** 이 문서의 슬라이드 번호와 부록 번호(A1–A20)는 63장판 덱 기준입니다. 43장판 번호는 [`presentation/SLIDE_MAP.md`](presentation/SLIDE_MAP.md)에서 찾습니다. `phase2/toolrl/`(도구 단위 행동 조사)과 `extra/phase4_rlaif/`(과제 범위 밖 추가 연구)는 이 저장소에서 뺐고, 63장판 덱과 함께 원본 저장소 [plantsyoon/rl-audio-editing](https://github.com/plantsyoon/rl-audio-editing)에 그대로 있습니다.
 
 
+> **저장소에 없는 참조 (2026-12-08 덧붙임).** 본문의 `INITIAL_AUDIT.md`, `e9_llm.py`, `matrix_v2.py`는 정식화 이전 초기 조사 단계의 연구용 파일이라 이 저장소와 원본 저장소 어디에도 넣지 않았습니다. 데이터 근거는 `aecrl/data/build_report.md`, `aecrl/data/splits_report.md`, `aecrl/data/table_meta.json`에서, 결측 처리와 보상 행렬은 `aecrl/rl/data.py`에서 확인할 수 있습니다. `config/mu_star.json`의 실제 위치는 `aecrl/data/mu_star.json`입니다.
+
 > **읽기 전에 (2026-12-07 덧붙임).** 이 문서는 실험 전에 쓴 정식화·사전 지정 계획이다. 'H+n'은 계획 시점 기준의 작업 시각 표기다. 계획 본문(§6 사전 지정 비교 P1·P2 포함)은 바꾸지 않았다. 계획 단계에서 '확인한다'고 적은 항목의 결과는 해당 줄 아래 **[확인 결과]**로 덧붙였다. 최종 결과는 `README.md`, 덱, `aecrl/runs/final/FINAL_TEST.md`에 있다.
 
 표기는 강의자료를 따른다. MDP $(S,A,P,R,\gamma)$ [01 p.29, p.32], 리턴 $R(\tau)=\sum_t r_t$ [01 p.43], 가치·Q 함수 [01 p.47, p.52], 벨만 방정식 [02 p.7, p.11, p.13, p.16].

@@ -429,7 +429,7 @@ python load_and_eval.py --bundle . --code <저장소>/aecrl --report verify.json
 
 | 파일 | 내용 |
 |---|---|
-| `presentation/Reinforcement_Learning_Project_Final.pptx` / `.pdf` | **최종 보고서**, 63장(본문 28 + 부록 35), 한국어 Speaker Notes |
+| `presentation/Reinforcement_Learning_Project_Final.pptx` / `.pdf` | **최종 보고서**, 43장(본문 25 + 부록 18), 한국어 Speaker Notes |
 | `presentation/VERIFIED_NUMBERS.md`, `figure_data/numbers.json` | 모든 수치의 출처·상태 검증표 |
 | `presentation/MATH_AND_IMPLEMENTATION.md`, `HYPERPARAMS.md` | 수식–코드 대조, 하이퍼파라미터 |
 | `presentation/figures/` | 그림 PNG(Portable Network Graphics; 200 dpi)/SVG. `scripts/generate_figures.py`로 다시 만들 수 있다 |
