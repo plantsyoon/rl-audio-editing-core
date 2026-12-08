@@ -7,7 +7,7 @@
 ## 핵심 발견 세 가지
 
 1. **RL은 비용을 고려해 "언제 멈출지"를 학습했다.** 보상을 clip끼리 섞은 대조군보다 REINFORCE +2.09 [+1.58, +2.61] 높아 clip별 신호를 실제로 학습했고, 비용 반영 점수 J_μ에서 기존 LLM 에이전트 E15보다 +1.33 [+0.70, +1.99](RL-dev OOF, Holm p .0014) 높았습니다. 평가 계획을 먼저 고정한 뒤 한 번만 평가한 RL-test 300에서도 +2.26 [+0.68, +3.98](Holm p .009)으로 재현됐습니다. 다만 같은 예산의 지도학습 MLP와는 거의 같은 수준입니다(아래 한계). (덱 19–20장, 부록 A15)
-2. **이득은 품질이 아니라 비용에서 나왔다.** 품질 J는 E15와 차이가 검출되지 않았고(63.36 vs 62.64), clip당 추정 도구 비용을 0.250분에서 0.130분으로 48% 줄였습니다. 주된 수단은 41% clip에서 도구를 실행하지 않고 원본을 내는 사전 정지인데, 그중 약 절반(47%)은 편집했으면 나았던 오판입니다. 다음 개선 지점은 정지 판단의 정확도입니다. (덱 21–22장)
+2. **이득은 품질이 아니라 비용에서 나왔다.** 품질 J는 E15와 수치상 비슷했고(63.36 vs 62.64, 이 조건의 차이는 검정하지 않음), clip당 추정 도구 비용을 0.250분에서 0.130분으로 48% 줄였습니다. 주된 수단은 41% clip에서 도구를 실행하지 않고 원본을 내는 사전 정지인데, 그중 약 절반(47%)은 편집했으면 나았던 오판입니다. 다음 개선 지점은 정지 판단의 정확도입니다. (덱 21–22장)
 3. **이 데이터에서는 결정을 여러 단계로 늘려도 나아지지 않았다.** 예산을 3회 준 정책도 두 번째 호출을 0.1–0.3%만 써서(B=2는 0.0%) 스스로 1단계 결정을 택했고, 예산 1회와 차이가 없었습니다(+0.15 [−0.05, +0.35]). 실제 오디오가 바뀌는 순차 편집 환경과 정답이 있는 통제 환경에서도 같았습니다. RL의 한계라기보다 앞 결과를 다시 편집하지 않는 데이터·환경의 한계로 해석합니다. (덱 23장, 부록 A11)
 
 **한계.** 같은 예산(3회)의 가장 강한 비RL 기준선인 지도학습 MLP 대비 REINFORCE는 +0.39 [+0.10, +0.69]로 작고 PPO는 같습니다(−0.01). 비용은 도구 호출 수로 추정한 값이라, 실측 시간과 공유 고정비로 바꾸면 E15 대비 +0.41 [−0.22, +1.08]로 유의하지 않습니다(부록 A10). test에서는 사전 정지 분류기·DP plug-in 대비 우위와 사전 등록 P1·P2가 확인되지 않았습니다. 비용 단가와 μ\*는 fold를 나누기 전 RL-dev 전체로 적합한 보상 상수입니다(경미한 누설, 덱 6장).
@@ -18,7 +18,8 @@
 | 학습 모델 다운로드 | [GitHub Release v1.0](https://github.com/plantsyoon/rl-audio-editing-core/releases/tag/v1.0): `model_bundle.tar.gz` (56 MB, OOF checkpoint 285개) · `final_test_models.tar.gz` (1.8 MB, RL-test 최종 모델 20개) |
 | RL-test 300 평가 결과 | [`aecrl/runs/final/FINAL_TEST.md`](aecrl/runs/final/FINAL_TEST.md) · 사전 고정한 계획 [`aecrl/FREEZE.json`](aecrl/FREEZE.json) |
 | 핸드아웃 점검표 | [`docs/HANDOUT_CHECKLIST.md`](docs/HANDOUT_CHECKLIST.md) |
-| 수치 검증표 · 슬라이드별 근거 | [`presentation/VERIFIED_NUMBERS.md`](presentation/VERIFIED_NUMBERS.md) · [`presentation/SLIDE_EVIDENCE_MAP.md`](presentation/SLIDE_EVIDENCE_MAP.md) (63장판 번호, 대응표 [`presentation/SLIDE_MAP.md`](presentation/SLIDE_MAP.md)) |
+| 슬라이드별 핵심 수치·근거 (43장판 번호) | [`presentation/SLIDE_EVIDENCE_MAP_43.md`](presentation/SLIDE_EVIDENCE_MAP_43.md) |
+| 수치 검증표 · 주장별 상세 근거 | [`presentation/VERIFIED_NUMBERS.md`](presentation/VERIFIED_NUMBERS.md) · [`presentation/SLIDE_EVIDENCE_MAP.md`](presentation/SLIDE_EVIDENCE_MAP.md) (이전 덱 번호, 대응표 [`presentation/SLIDE_MAP.md`](presentation/SLIDE_MAP.md)) |
 | 상세 재현 문서 · 코드 출처 | [`docs/REPRODUCTION.md`](docs/REPRODUCTION.md) · [`docs/CODE_PROVENANCE.md`](docs/CODE_PROVENANCE.md) |
 
 **처음 읽는 순서 (약 10분).** ① 위 세 가지 발견 → ② 덱 4장(한눈에 보기), 8–12장(환경), 19–23장(결과), 24장(결론) → ③ 실행은 §1.
@@ -169,7 +170,7 @@ CascadeEnv, RL-dev OOF n = 1,347, seed 5개, μ = 0.5μ\*, B = 3. 괄호는 E15 
 
 ## 4. 자료
 
-- **최종 PPT:** `presentation/Reinforcement_Learning_Project_Final.pptx` / `.pdf` (43장). 슬라이드별 수치 근거는 `presentation/SLIDE_EVIDENCE_MAP.md`, 수치 검증표는 `presentation/VERIFIED_NUMBERS.md`입니다(둘 다 63장판 번호, 대응표 `presentation/SLIDE_MAP.md`).
+- **최종 PPT:** `presentation/Reinforcement_Learning_Project_Final.pptx` / `.pdf` (43장). 슬라이드별 핵심 수치와 근거 파일은 [`presentation/SLIDE_EVIDENCE_MAP_43.md`](presentation/SLIDE_EVIDENCE_MAP_43.md)(43장판 번호)에 있습니다. 주장별 상세 대응 `presentation/SLIDE_EVIDENCE_MAP.md`와 수치 검증표 `presentation/VERIFIED_NUMBERS.md`는 이전 덱 번호를 씁니다(대응표 `presentation/SLIDE_MAP.md`).
 - **학습 모델:** [Release v1.0](https://github.com/plantsyoon/rl-audio-editing-core/releases/tag/v1.0)의 `model_bundle.tar.gz` (55,949,870 B, sha256 `8aee3a392dfda593c61a731704784d7884083444aa1cc195f2a8d389f324f1fc`). 구성과 선택 규칙은 묶음 안 `README.md`와 `presentation/MODEL_CHECKPOINTS.md`에 있습니다. RL-test 300 평가에 쓴 최종 모델 20개는 같은 Release의 `final_test_models.tar.gz` (1,752,491 B, sha256 `db910dbb817a7e4740aed9424f9f490961993daef3a0ad5b4617ef825e023c69`)입니다. 두 파일은 원본 저장소 Release v1.0과 같습니다(sha256 동일). 최종 모델은 test 평가 뒤인 2026-12-08에 추가했고, 묶음 안 파일은 `aecrl/runs/final/`의 학습 산출물을 그대로 복사한 것입니다.
 - **상세 실험:** 전체 결론 [`docs/background/COURSE_PROJECT_FINAL_RESULTS.md`](docs/background/COURSE_PROJECT_FINAL_RESULTS.md), MDP 정의 [`MDP_FORMULATION.md`](MDP_FORMULATION.md), 수식–코드 대조 `presentation/MATH_AND_IMPLEMENTATION.md`.
 - **참고문헌:** 덱 25장(References)과 [`docs/REPRODUCTION.md`](docs/REPRODUCTION.md) §12. 강화학습 강의자료 01–12(2026년 2학기)를 이론 기준으로 썼습니다.

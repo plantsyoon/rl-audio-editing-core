@@ -42,7 +42,7 @@
 |---|---|---|---|---|
 | 문제 정의·환경 구현 (25) | 완료 | `aecrl/rl/env.py`, `featurize.py`, `data.py`, `aecrl/build/*.py`, `aecrl/tests/test_env.py` | `aecrl/data/splits.json`, `mu_star.json`, `build_report.md` | 2–12, 27, 36–37 |
 | 알고리즘 구현·실험 설계 (30) | 완료 | `aecrl/algos/{ddqn,reinforce,ppo,linucb_lints,X6_offline}/`, `aecrl/rl/{dp_plugin,stats,evaluate,buffers,nets}.py`, `phase2/sequential/direct.py` | `presentation/HYPERPARAMS.md`, `presentation/figure_data/hp_grid.json`, `aecrl/FREEZE.json` | 13–17, 28–32, 38, 40–41 |
-| 결과 분석·해석 (30) | 완료 | `aecrl/algos/*/aggregate.py`·`analyze.py`, `phase2/*/`, `phase3/active/scripts/analyze_final.py` | `aecrl/algos/reinforce/RESULT_TABLES.md`, `aecrl/algos/ppo/results_summary.json`, `aecrl/algos/ddqn/results.json`, `phase2/sequential/results/*.json`, `phase2/seqenv/results_gates_final.json`, `phase3/active/results/FINAL_ANALYSIS.json`, `aecrl/runs/final/FINAL_TEST.md`, `presentation/VERIFIED_NUMBERS.md` | 4, 18–24, 33–37, 43 |
+| 결과 분석·해석 (30) | 완료 | `aecrl/algos/*/aggregate.py`·`analyze.py`, `phase2/*/`, `phase3/active/scripts/analyze_final.py` | `aecrl/algos/reinforce/RESULT_TABLES.md`, `aecrl/algos/ppo/results_summary.json`, `aecrl/algos/ddqn/results.json`, `phase2/sequential/results/*.json`, `phase2/seqenv/results_gates_final.json`, `phase3/active/results/FINAL_ANALYSIS.json`, `aecrl/runs/final/FINAL_TEST.md`, `presentation/SLIDE_EVIDENCE_MAP_43.md`(43장판 번호), `presentation/VERIFIED_NUMBERS.md` | 4, 18–24, 33–37, 43 |
 | 보고서·코드 완성도, README (15) | 부분 | `README.md`, `requirements.txt`, `.gitignore`, `docs/` | `presentation/Reinforcement_Learning_Project_Final.pptx`/`.pdf` | 1, 4, 24, 25(참고문헌), 41 |
 
 평가 항목 4의 남은 일: Cyber Campus 제출(본인).

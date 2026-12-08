@@ -1,6 +1,8 @@
 # VERIFIED_NUMBERS — 발표 덱 수치 검증표
 
-> **이 저장소(43장판) 안내.** 이 문서의 슬라이드 번호와 부록 번호(A1–A20)는 63장판 덱 기준입니다. 43장판 번호는 [`presentation/SLIDE_MAP.md`](../presentation/SLIDE_MAP.md)에서 찾습니다. `phase2/toolrl/`(도구 단위 행동 조사)과 `extra/phase4_rlaif/`(과제 범위 밖 추가 연구)는 이 저장소에서 뺐고, 63장판 덱과 함께 원본 저장소 [plantsyoon/rl-audio-editing](https://github.com/plantsyoon/rl-audio-editing)에 그대로 있습니다.
+> **43장판 번호로 볼 때는 [`presentation/SLIDE_EVIDENCE_MAP_43.md`](SLIDE_EVIDENCE_MAP_43.md)를 먼저 보세요.** 슬라이드마다 핵심 수치와 근거 파일을 43장판 번호로 정리했습니다.
+>
+> **이 저장소(43장판) 안내.** 이 문서의 슬라이드 번호와 부록 번호(A1–A20)는 이전 덱(63장판과 그 이전 판) 기준입니다. 43장판 번호는 [`presentation/SLIDE_MAP.md`](../presentation/SLIDE_MAP.md)에서 찾습니다. `phase2/toolrl/`(도구 단위 행동 조사)과 `extra/phase4_rlaif/`(과제 범위 밖 추가 연구)는 이 저장소에서 뺐고, 63장판 덱과 함께 원본 저장소 [plantsyoon/rl-audio-editing](https://github.com/plantsyoon/rl-audio-editing)에 그대로 있습니다.
 
 
 - 작성 2026-11-28 (15시대). 기계 판독본: `figure_data/numbers.json` (124 항목, 항목마다 value / source / setting / status). 추출 스크립트: `scripts/extract_numbers.py` (원 결과 JSON만 읽음), 서버 읽기 전용 추출기: `scripts/extract_server_curves.py`, `scripts/extract_granularity_server.py`. 서버 파일 사본: `figure_data/server_copies/` (md5 일치 확인).

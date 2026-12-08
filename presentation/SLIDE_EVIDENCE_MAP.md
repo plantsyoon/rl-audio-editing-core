@@ -1,6 +1,8 @@
 # SLIDE_EVIDENCE_MAP — 주장 ↔ 근거 대응표 (최종, 슬라이드 번호 포함)
 
-> **이 저장소(43장판) 안내.** 이 문서의 슬라이드 번호와 부록 번호(A1–A20)는 63장판 덱 기준입니다. 43장판 번호는 [`presentation/SLIDE_MAP.md`](../presentation/SLIDE_MAP.md)에서 찾습니다. `phase2/toolrl/`(도구 단위 행동 조사)과 `extra/phase4_rlaif/`(과제 범위 밖 추가 연구)는 이 저장소에서 뺐고, 63장판 덱과 함께 원본 저장소 [plantsyoon/rl-audio-editing](https://github.com/plantsyoon/rl-audio-editing)에 그대로 있습니다.
+> **43장판 번호로 볼 때는 [`presentation/SLIDE_EVIDENCE_MAP_43.md`](SLIDE_EVIDENCE_MAP_43.md)를 먼저 보세요.** 슬라이드마다 핵심 수치와 근거 파일을 43장판 번호로 정리했습니다.
+>
+> **이 저장소(43장판) 안내.** 이 문서의 슬라이드 번호와 부록 번호(A1–A20)는 이전 덱(63장판과 그 이전 판) 기준입니다. 43장판 번호는 [`presentation/SLIDE_MAP.md`](../presentation/SLIDE_MAP.md)에서 찾습니다. `phase2/toolrl/`(도구 단위 행동 조사)과 `extra/phase4_rlaif/`(과제 범위 밖 추가 연구)는 이 저장소에서 뺐고, 63장판 덱과 함께 원본 저장소 [plantsyoon/rl-audio-editing](https://github.com/plantsyoon/rl-audio-editing)에 그대로 있습니다.
 
 
 - 기준: VERIFIED_NUMBERS.md, `figure_data/numbers.json`(키 = 마지막 열 괄호). 상태: raw / raw-recomputed / doc-CI / doc-only / exploratory (정의는 VERIFIED_NUMBERS.md 머리말).

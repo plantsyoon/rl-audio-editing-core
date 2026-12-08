@@ -2,7 +2,8 @@
 
 이 저장소의 덱(`presentation/Reinforcement_Learning_Project_Final.pptx`, 43장 = 본문 25 + 부록 18)은 원본 저장소 [plantsyoon/rl-audio-editing](https://github.com/plantsyoon/rl-audio-editing)의 63장판 덱을 핵심 인사이트 중심으로 줄인 판입니다. 수치·근거는 같고, 슬라이드를 옮기거나 뺐습니다.
 
-- `SLIDE_EVIDENCE_MAP.md`, `VERIFIED_NUMBERS.md`, `docs/REPRODUCTION.md`의 슬라이드 번호와 "부록 A?" 표기는 63장판 기준입니다. 아래 표로 43장판 번호를 찾습니다.
+- 43장판 슬라이드별 핵심 수치와 근거 파일은 [`SLIDE_EVIDENCE_MAP_43.md`](SLIDE_EVIDENCE_MAP_43.md)에 43장판 번호로 있습니다.
+- `SLIDE_EVIDENCE_MAP.md`, `VERIFIED_NUMBERS.md`, `docs/REPRODUCTION.md`의 슬라이드 번호와 "부록 A?" 표기는 이전 덱 기준입니다. 아래 표로 43장판 번호를 찾습니다.
 - "43장판에 없음"인 슬라이드는 원본 저장소의 63장판 덱에 그대로 있습니다.
 - 43장판에서 새로 만든 슬라이드: 4장(핵심 결과 한눈에: 세 가지 발견). 63장판 26장(결과 해석 및 한계)과 27장(결론)은 43장판 24장(결론: 세 가지 발견과 한계)으로 합쳤습니다.
 
