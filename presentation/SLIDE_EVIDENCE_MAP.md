@@ -1,5 +1,8 @@
 # SLIDE_EVIDENCE_MAP — 주장 ↔ 근거 대응표 (최종, 슬라이드 번호 포함)
 
+> **이 저장소(43장판) 안내.** 이 문서의 슬라이드 번호와 부록 번호(A1–A20)는 63장판 덱 기준입니다. 43장판 번호는 [`presentation/SLIDE_MAP.md`](../presentation/SLIDE_MAP.md)에서 찾습니다. `phase2/toolrl/`(도구 단위 행동 조사)과 `extra/phase4_rlaif/`(과제 범위 밖 추가 연구)는 이 저장소에서 뺐고, 63장판 덱과 함께 원본 저장소 [plantsyoon/rl-audio-editing](https://github.com/plantsyoon/rl-audio-editing)에 그대로 있습니다.
+
+
 - 기준: VERIFIED_NUMBERS.md, `figure_data/numbers.json`(키 = 마지막 열 괄호). 상태: raw / raw-recomputed / doc-CI / doc-only / exploratory (정의는 VERIFIED_NUMBERS.md 머리말).
 - 공통 설정 약어: **OOF** = RL-dev 바깥 5-fold OOF n = 1,347, 공식 sample macro ×100, B = 3, K = 3, seed 0–4. **P1** = OOF + μ = 0.5μ*. **P2** = OOF + μ = 0. **SEQ** = SeqEditEnv 파일럿 RL-dev 무작위 120 clip, μ = 0.5μ*, v1 선택 → v23 평가.
 - 덱 본문 수치는 RL-dev OOF 결과다. RL-test 300은 FREEZE.json 커밋 후 2026-12-07에 1회만 평가했고, 그 결과는 A20(63장)과 aecrl/runs/final/FINAL_TEST.md에만 있다.

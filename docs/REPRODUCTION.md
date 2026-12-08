@@ -1,5 +1,8 @@
 # 상세 재현 문서 — Reinforcement Learning Project
 
+> **이 저장소(43장판) 안내.** 이 문서의 슬라이드 번호와 부록 번호(A1–A20)는 63장판 덱 기준입니다. 43장판 번호는 [`presentation/SLIDE_MAP.md`](../presentation/SLIDE_MAP.md)에서 찾습니다. `phase2/toolrl/`(도구 단위 행동 조사)과 `extra/phase4_rlaif/`(과제 범위 밖 추가 연구)는 이 저장소에서 뺐고, 63장판 덱과 함께 원본 저장소 [plantsyoon/rl-audio-editing](https://github.com/plantsyoon/rl-audio-editing)에 그대로 있습니다.
+
+
 > 저장소 첫 화면은 [README.md](../README.md)다. 이 문서는 데이터·환경·알고리즘·명령·결과를 자세히 적은 재현 문서이고, 경로는 모두 **저장소 루트 기준**이다.
 
 ## Reinforcement Learning for Audio Editing Agents: Learning Cost-Aware Stop-or-Edit Decisions and Testing Sequential Value
@@ -363,7 +366,7 @@ phase2/                    ← 보상(reward)·상태(state)·순차성(sequenti
                              ·SeqEditEnv(seqenv)·도구 수준 감사(toolrl, 종료)
 presentation/              ← 보고서 PPT/PDF, 그림, 수치 검증표, MODEL_CHECKPOINTS.md
 phase3/active/             ← Active Editing 통제 환경(덱 25·58·59)
-extra/phase4_rlaif/        ← 과제 범위 밖: RLAIF 후보 선택 추가 연구(덱 이후, 원자료 jsonl 제외)
+(extra/phase4_rlaif/, phase2/toolrl/ ← 43장판 저장소에서는 뺌. 원본 저장소에 있음)
 (release/)                 ← 로컬 모델 묶음 사본. .gitignore로 제외, Release 자산/외부 링크로만 배포(§9)
 MDP_FORMULATION.md         ← MDP 정식화·사전 지정 비교(P1·P2) 계획서
 docs/background/           ← 개발 중 정리 문서: COURSE_PROJECT_FINAL_RESULTS.md, INTEGRATED_RESULTS.md, THEORY_NOTES.md

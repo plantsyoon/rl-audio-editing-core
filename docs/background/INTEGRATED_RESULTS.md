@@ -1,5 +1,8 @@
 # 통합 결과 (Integrated Results) — 비용 인지형 편집 조건 연쇄 RL
 
+> **이 저장소(43장판) 안내.** 이 문서의 슬라이드 번호와 부록 번호(A1–A20)는 63장판 덱 기준입니다. 43장판 번호는 [`presentation/SLIDE_MAP.md`](../../presentation/SLIDE_MAP.md)에서 찾습니다. `phase2/toolrl/`(도구 단위 행동 조사)과 `extra/phase4_rlaif/`(과제 범위 밖 추가 연구)는 이 저장소에서 뺐고, 63장판 덱과 함께 원본 저장소 [plantsyoon/rl-audio-editing](https://github.com/plantsyoon/rl-audio-editing)에 그대로 있습니다.
+
+
 작성: 2026-11-27 22시경. 알고리즘 6계열(LinUCB/LinTS, REINFORCE, PPO, Double DQN, 오프라인 BC/CQL/DQN)의 결과를 같은 기준으로 묶은 문서다.
 원본은 `aecrl/algos/<알고리즘>/RESULT.md`(DDQN은 `aecrl/algos/ddqn/tables.md`)이며 아래 수치는 모두 그 파일에서 그대로 옮겼다.
 

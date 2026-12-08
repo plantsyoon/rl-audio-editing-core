@@ -1,5 +1,8 @@
 # MDP 정식화(MDP Formulation) — 비용 인지형 편집 조건 연쇄(Cost-aware Editing Cascade) v2
 
+> **이 저장소(43장판) 안내.** 이 문서의 슬라이드 번호와 부록 번호(A1–A20)는 63장판 덱 기준입니다. 43장판 번호는 [`presentation/SLIDE_MAP.md`](presentation/SLIDE_MAP.md)에서 찾습니다. `phase2/toolrl/`(도구 단위 행동 조사)과 `extra/phase4_rlaif/`(과제 범위 밖 추가 연구)는 이 저장소에서 뺐고, 63장판 덱과 함께 원본 저장소 [plantsyoon/rl-audio-editing](https://github.com/plantsyoon/rl-audio-editing)에 그대로 있습니다.
+
+
 > **읽기 전에 (2026-12-07 덧붙임).** 이 문서는 실험 전에 쓴 정식화·사전 지정 계획이다. 'H+n'은 계획 시점 기준의 작업 시각 표기다. 계획 본문(§6 사전 지정 비교 P1·P2 포함)은 바꾸지 않았다. 계획 단계에서 '확인한다'고 적은 항목의 결과는 해당 줄 아래 **[확인 결과]**로 덧붙였다. 최종 결과는 `README.md`, 덱, `aecrl/runs/final/FINAL_TEST.md`에 있다.
 
 표기는 강의자료를 따른다. MDP $(S,A,P,R,\gamma)$ [01 p.29, p.32], 리턴 $R(\tau)=\sum_t r_t$ [01 p.43], 가치·Q 함수 [01 p.47, p.52], 벨만 방정식 [02 p.7, p.11, p.13, p.16].

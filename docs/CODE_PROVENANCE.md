@@ -1,5 +1,8 @@
 # CODE_PROVENANCE — 코드 출처 점검표
 
+> **이 저장소(43장판) 안내.** 이 문서의 슬라이드 번호와 부록 번호(A1–A20)는 63장판 덱 기준입니다. 43장판 번호는 [`presentation/SLIDE_MAP.md`](../presentation/SLIDE_MAP.md)에서 찾습니다. `phase2/toolrl/`(도구 단위 행동 조사)과 `extra/phase4_rlaif/`(과제 범위 밖 추가 연구)는 이 저장소에서 뺐고, 63장판 덱과 함께 원본 저장소 [plantsyoon/rl-audio-editing](https://github.com/plantsyoon/rl-audio-editing)에 그대로 있습니다.
+
+
 작성 2026-12-07. 이 저장소 사본(`rl-audio-editing/`)의 코드를 직접 읽고 작성했다.
 
 **점검 방법**
@@ -130,7 +133,7 @@
 | LightGBM | `phase2/sequential/nonseq.py` | MIT |
 | transformers, sentence-transformers | `phase2/state/extract_*.py`, `phase2/seqenv/analysis/*` | Apache-2.0 |
 | librosa, soundfile | 오디오 특징 추출 | ISC, BSD-3-Clause |
-| demucs | `phase2/toolrl/scripts/toolrl_lib.py` | MIT |
+| demucs | `phase2/toolrl/scripts/toolrl_lib.py` (원본 저장소에만 있음) | MIT |
 | `dbs`(DBS-TIGER) | `toolrl_lib.py` L40–41 | **미확인** |
 | pptxgenjs (npm) | `presentation/scripts/*.js` | MIT |
 | 챌린지 코드 `router`, `tools`, `perception_server` | `phase2/seqenv/route_worker.py`, `phase3/active/scripts/build_env.py`가 서버 경로 `~/aec-work/newarch/src`에서 import | **미확인(비공개 챌린지 코드)**. 저장소에 없음 |

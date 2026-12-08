@@ -1,5 +1,8 @@
 # COURSE_PROJECT_FINAL_RESULTS — 강화학습 수업 프로젝트 최종 결과 정리
 
+> **이 저장소(43장판) 안내.** 이 문서의 슬라이드 번호와 부록 번호(A1–A20)는 63장판 덱 기준입니다. 43장판 번호는 [`presentation/SLIDE_MAP.md`](../../presentation/SLIDE_MAP.md)에서 찾습니다. `phase2/toolrl/`(도구 단위 행동 조사)과 `extra/phase4_rlaif/`(과제 범위 밖 추가 연구)는 이 저장소에서 뺐고, 63장판 덱과 함께 원본 저장소 [plantsyoon/rl-audio-editing](https://github.com/plantsyoon/rl-audio-editing)에 그대로 있습니다.
+
+
 작성 2026-11-30. 이 문서는 프로젝트 전체(Phase 1 → Phase 2 → SeqEditEnv → tool-level → active editing)의 결론을 한곳에 모은다. 수치는 각 원문서에서 그대로 옮겼고 새로 계산한 값은 없다. 원문서 위치는 표마다 적었다.
 
 ## 0. 한 줄 결론

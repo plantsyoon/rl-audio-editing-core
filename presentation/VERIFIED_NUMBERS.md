@@ -1,5 +1,8 @@
 # VERIFIED_NUMBERS — 발표 덱 수치 검증표
 
+> **이 저장소(43장판) 안내.** 이 문서의 슬라이드 번호와 부록 번호(A1–A20)는 63장판 덱 기준입니다. 43장판 번호는 [`presentation/SLIDE_MAP.md`](../presentation/SLIDE_MAP.md)에서 찾습니다. `phase2/toolrl/`(도구 단위 행동 조사)과 `extra/phase4_rlaif/`(과제 범위 밖 추가 연구)는 이 저장소에서 뺐고, 63장판 덱과 함께 원본 저장소 [plantsyoon/rl-audio-editing](https://github.com/plantsyoon/rl-audio-editing)에 그대로 있습니다.
+
+
 - 작성 2026-11-28 (15시대). 기계 판독본: `figure_data/numbers.json` (124 항목, 항목마다 value / source / setting / status). 추출 스크립트: `scripts/extract_numbers.py` (원 결과 JSON만 읽음), 서버 읽기 전용 추출기: `scripts/extract_server_curves.py`, `scripts/extract_granularity_server.py`. 서버 파일 사본: `figure_data/server_copies/` (md5 일치 확인).
 - 상태 표기: **raw** = 원 결과 JSON/로그에서 직접 확인 · **raw-recomputed** = 원 run 파일에서 다시 계산해 문서와 일치 확인 · **doc-CI** = 점추정은 raw, CI는 집계 스크립트가 쓴 표(`*.md`)에만 있음 · **doc-only** = 문서 값, raw 미저장 · **exploratory** = 사전 등록 아님.
 - 경로는 ROOT(`audio_rl/`) 기준. "서버" = `~/aecrl/…`(읽기만 함).
