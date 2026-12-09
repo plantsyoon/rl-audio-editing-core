@@ -112,31 +112,9 @@
 
 강의자료 대응은 덱 60장(A18)과 `presentation/MATH_AND_IMPLEMENTATION.md`에 있다.
 
-## 6. 보고서·발표에 쓸 주장과 쓰지 않을 주장
-
-**쓴다**
-- "비용 인지형 RL 에이전트가 기존 LLM 편집 에이전트와 비슷한 품질을 실행 비용 48~58% 절감으로 달성해, 비용 반영 점수에서 우수했다(dev OOF, 탐색적)."
-- "보상 셔플 대조로 정책이 clip별 신호를 학습했음을 확인했다."
-- "세 개의 사전 등록 연구에서 순차 RL의 이득을 찾지 못했다. 병목은 알고리즘이 아니라 관측 정보와 결과 잡음이다."
-
-**쓰지 않는다**
-- 편집 품질(J, IF)을 RL이 올렸다는 주장
-- PPO가 E15를 "이겼다"는 주장(Holm p 0.099)
-- PPO가 DP plug-in과 "동등하다"는 주장(TOST 실패)
-- RL-test 300에서 REINFORCE가 분류기·DP plug-in보다 낫다는 주장(재현 안 됨)
-- Active editing 결과를 실제 벤치마크(IF/CR/EMR) 결과로 쓰는 것(통제 환경의 정답 dB다)
-
 ## 7. 한계
 
 - 주 결과는 dev OOF다. RL-test 300 1회 확인에서는 E15·규칙 정책 대비 우위만 재현됐다(n = 300 최소 검출 효과 ≈ 3.2 J). OOF 검정력: 최소 검출 효과 ≈ 1.5 J.
 - 분류기 고정비를 넣으면 J_μ 이득이 유의하지 않다.
 - 대부분의 비교는 탐색적이다. inner-val 216 clip의 잡음 때문에 HP 선택에 낙관 편향이 있다(0.1~0.7 J).
 - Active editing은 통제 환경(구간 이득 편집만, CLAP 창 검출 Read만)이다. 더 강한 도구에서는 결론이 달라질 수 있다. 실제 오디오 판정은 judge가 필요해서 하지 않았다.
-
-## 8. 제출 전 남은 일 (사용자)
-
-- (완료, 2026-12-07) 발표자료(`presentation/Reinforcement_Learning_Project_Final.pptx`)에 이름, 학번, GitHub URL, 제출일, 모델 URL을 넣고 PDF를 다시 내보냈다.
-- GitHub 저장소를 만들고 모델 묶음(`release/model_bundle.tar.gz`, 약 56 MB)을 올린다. (완료) `table.npz`는 2026-12-07 공개했다.
-- `docs/CODE_PROVENANCE.md` 2부의 학생 확인 항목을 확인한다.
-- Active editing 결과는 Final 덱 25장(본문 요약)과 58·59장(부록 A17)에 반영했다(§4.1 표 + "Case A").
-- 제출 기한 12/9를 확인한다.
