@@ -14,7 +14,7 @@
 
 | 바로가기 | 위치 |
 |---|---|
-| 최종 PPT 보고서 (43장, 본문 25 + 부록 18) | [`presentation/Reinforcement_Learning_Project_Final.pptx`](presentation/Reinforcement_Learning_Project_Final.pptx) · [PDF](presentation/Reinforcement_Learning_Project_Final.pdf) |
+| 최종 PPT 보고서 (43장, 본문 25 + 부록 18) | 저장소에는 포함하지 않음 (과제 제출 시스템으로 제출) |
 | 학습 모델 다운로드 | [GitHub Release v1.0](https://github.com/plantsyoon/rl-audio-editing-core/releases/tag/v1.0): `model_bundle.tar.gz` (56 MB, OOF checkpoint 285개) · `final_test_models.tar.gz` (1.8 MB, RL-test 최종 모델 20개) |
 | RL-test 300 평가 결과 | [`aecrl/runs/final/FINAL_TEST.md`](aecrl/runs/final/FINAL_TEST.md) · 사전 고정한 계획 [`aecrl/FREEZE.json`](aecrl/FREEZE.json) |
 | 핸드아웃 점검표 | [`docs/HANDOUT_CHECKLIST.md`](docs/HANDOUT_CHECKLIST.md) |
@@ -170,7 +170,7 @@ CascadeEnv, RL-dev OOF n = 1,347, seed 5개, μ = 0.5μ\*, B = 3. 괄호는 E15 
 
 ## 4. 자료
 
-- **최종 PPT:** `presentation/Reinforcement_Learning_Project_Final.pptx` / `.pdf` (43장). 슬라이드별 핵심 수치와 근거 파일은 [`presentation/SLIDE_EVIDENCE_MAP_43.md`](presentation/SLIDE_EVIDENCE_MAP_43.md)(43장판 번호)에 있습니다. 주장별 상세 대응 `presentation/SLIDE_EVIDENCE_MAP.md`와 수치 검증표 `presentation/VERIFIED_NUMBERS.md`는 이전 덱 번호를 씁니다(대응표 `presentation/SLIDE_MAP.md`).
+- **최종 PPT:** PPT·PDF 파일은 저장소에 포함하지 않습니다. 슬라이드별 핵심 수치와 근거 파일은 [`presentation/SLIDE_EVIDENCE_MAP_43.md`](presentation/SLIDE_EVIDENCE_MAP_43.md)(43장판 번호)에 있습니다. 주장별 상세 대응 `presentation/SLIDE_EVIDENCE_MAP.md`와 수치 검증표 `presentation/VERIFIED_NUMBERS.md`는 이전 덱 번호를 씁니다(대응표 `presentation/SLIDE_MAP.md`).
 - **학습 모델:** [Release v1.0](https://github.com/plantsyoon/rl-audio-editing-core/releases/tag/v1.0)의 `model_bundle.tar.gz` (55,949,870 B, sha256 `8aee3a392dfda593c61a731704784d7884083444aa1cc195f2a8d389f324f1fc`). 구성과 선택 규칙은 묶음 안 `README.md`와 `presentation/MODEL_CHECKPOINTS.md`에 있습니다. RL-test 300 평가에 쓴 최종 모델 20개는 같은 Release의 `final_test_models.tar.gz` (1,752,491 B, sha256 `db910dbb817a7e4740aed9424f9f490961993daef3a0ad5b4617ef825e023c69`)입니다. 두 파일은 원본 저장소 Release v1.0과 같습니다(sha256 동일). 최종 모델은 test 평가 뒤인 2026-12-08에 추가했고, 묶음 안 파일은 `aecrl/runs/final/`의 학습 산출물을 그대로 복사한 것입니다.
 - **상세 실험:** 전체 결론 [`docs/background/COURSE_PROJECT_FINAL_RESULTS.md`](docs/background/COURSE_PROJECT_FINAL_RESULTS.md), MDP 정의 [`MDP_FORMULATION.md`](MDP_FORMULATION.md), 수식–코드 대조 `presentation/MATH_AND_IMPLEMENTATION.md`.
 - **참고문헌:** 덱 25장(References)과 [`docs/REPRODUCTION.md`](docs/REPRODUCTION.md) §12. 강화학습 강의자료 01–12(2026년 2학기)를 이론 기준으로 썼습니다.
